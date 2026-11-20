@@ -1,16 +1,13 @@
+
 using UnityEngine;
 
 public class VehicleMovement : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public float speed = 2f;
 
-    // Update is called once per frame
     void Update()
     {
-        
+        // Move the vehicle upward every frame
+        transform.Translate(Vector3.up * speed * Time.deltaTime);
     }
 }
