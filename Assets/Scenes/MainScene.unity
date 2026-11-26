@@ -153,6 +153,7 @@ MonoBehaviour:
   turnPoint: {fileID: 667672180}
   endPoint: {fileID: 1559210661}
   startDelay: 0
+  turnPause: 3
 --- !u!212 &20488419
 SpriteRenderer:
   serializedVersion: 3
@@ -292,7 +293,8 @@ MonoBehaviour:
   speed: 1
   turnPoint: {fileID: 919941188}
   endPoint: {fileID: 919617226}
-  startDelay: 2
+  startDelay: 0
+  turnPause: 0
 --- !u!212 &211453531
 SpriteRenderer:
   serializedVersion: 3
@@ -401,7 +403,8 @@ MonoBehaviour:
   speed: 1.5
   turnPoint: {fileID: 1214932686}
   endPoint: {fileID: 49128269}
-  startDelay: 4
+  startDelay: 0
+  turnPause: 0
 --- !u!212 &352304203
 SpriteRenderer:
   serializedVersion: 3
