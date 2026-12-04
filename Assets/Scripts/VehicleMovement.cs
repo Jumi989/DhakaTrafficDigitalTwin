@@ -12,6 +12,13 @@ public class VehicleMovement : MonoBehaviour
 [SerializeField] private float turnPause;
 private float moveAt;
 
+public void ApplyScenario(float delay, float travelSpeed, float pause)
+{
+    startDelay = delay;
+    speed = travelSpeed;
+    turnPause = pause;
+}
+
 private void Start()
 {
     moveAt = Time.time + startDelay;

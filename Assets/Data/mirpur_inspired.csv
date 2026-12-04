@@ -1,0 +1,4 @@
+vehicle,startDelaySeconds,speedUnitsPerSecond,turnPauseSeconds
+Car,2,4.50,0
+Rickshaw,0,2.20,0
+CNG,0,3.71,0
